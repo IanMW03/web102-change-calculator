@@ -1,14 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Change Calculator</title>
+</head>
+<body>
+  <h1>Change Calculator</h1>
 
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <title>Change Calculator</title>
-  </head>
-  <body>
-    <!-- Write your markup here -->
+  <label for="amount-due">Amount Due</label>
+  <input id="amount-due" type="number" step="0.01" placeholder="e.g. 13.34" />
 
-    <!-- Don't forget to add your <script> tag here -->
+  <label for="amount-received">Amount Received</label>
+  <input id="amount-received" type="number" step="0.01" placeholder="e.g. 20.00" />
 
-  </body>
+  <button id="calculate-change" type="button">Calculate Change</button>
+
+  <!-- EXACT outputs the tests expect -->
+  <p id="dollars-output">0</p>
+  <p id="quarters-output">0</p>
+  <p id="dimes-output">0</p>
+  <p id="nickels-output">0</p>
+  <p id="pennies-output">0</p>
+
+  <!-- Important: use a relative path with ./ to avoid server path issues -->
+  <script src="./main.js"></script>
+</body>
 </html>
